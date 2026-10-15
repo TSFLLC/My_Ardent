@@ -1,0 +1,28 @@
+Hi Martha,
+
+Following our initial discussion regarding the Sleep Lab SharePoint solution, I have been reviewing the implementation approach and am ready to move forward with the POC.
+
+We already have the test data spreadsheet and the list of users with their respective permission levels.
+
+Before proceeding, I would like to confirm a few items:
+
+1. **SharePoint Site:** Should we use an existing company SharePoint site or create a dedicated site for the Sleep Lab POC?
+
+2. **Access:** Once the site is identified, could you grant me the necessary permissions to configure the SharePoint Lists, columns, views, and related settings?
+
+3. **Technical Considerations:** Are there any company SharePoint policies or restrictions I should be aware of, particularly regarding PowerShell and site permissions?
+
+I would also appreciate the opportunity to schedule a brief 20–30 minute meeting with you to clarify the site setup, discuss the implementation approach, and align on the next steps.
+
+Once the site and access are confirmed, I can begin configuring the POC using the existing test data and agreed requirements.
+
+Please let me know your availability for a short meeting.
+
+Thank you,  
+Serge
+
+
+
+I've made good progress on the Sleep Lab SharePoint project. I've completed an initial technical evaluation and confirmed that SharePoint Lists can support the tracking workflow, including scheduling, scoring, interpretation, and follow-up.
+Martha has already provided the test data and user permission requirements. My next step is to coordinate with her on selecting the company SharePoint site and obtaining the necessary access.
+Once that's confirmed, I'll build the official POC in our company environment and validate it with the team.”
