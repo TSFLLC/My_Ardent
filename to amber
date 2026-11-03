@@ -1,0 +1,22 @@
+Subject: Re: one on one meeting
+
+Hi Amber,
+
+Happy to. The use case is sensitive-column governance on our TERA SQL Server sources.
+
+Today a developer can add a column holding sensitive data and nothing flags it until someone happens to look. What we want is for Alation to detect columns that are new since the last metadata extraction, classify them against our approved data classifications, flag the ones that require masking, route those to a named steward for approval, and then confirm the masking was actually applied in the database. The measure we care about is how long a sensitive column sits unprotected before that happens.
+
+So the questions I'd like to get through on the call:
+
+1. Which components do we currently have licensed and enabled? Specifically the Data Governance App — Policy Center, Workflow Center, Stewardship Workbench — and which version we're on.
+2. Does our version support workflow automation / automation bots for missing security classifications, and what does that cover out of the box versus what we'd have to build?
+3. What's the recommended way to identify columns added since the previous extraction — Alation Analytics, the APIs, or something native I'm missing?
+4. For classification on SQL Server sources, what's native and what needs a partner integration? And what permissions does value-level sampling require?
+5. Anything other customers have run into when writing classification and masking status back to column custom fields at volume.
+
+If any of that is better answered by a solution architect or a CS engineer, please bring them along.
+
+On the weekly slot: [your availability here] — happy to move it to whatever works on your side.
+
+Thanks,
+Serge
